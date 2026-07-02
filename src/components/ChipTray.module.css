@@ -1,0 +1,88 @@
+.tray {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 12px 14px;
+  transition: opacity 0.2s;
+}
+
+.disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+  margin-bottom: 10px;
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.chip {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 3px dashed rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 800;
+  color: white;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.chip:hover:not(:disabled) {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.chip:active:not(:disabled) { transform: scale(0.97); }
+.chip:disabled { opacity: 0.35; cursor: not-allowed; }
+
+.chip1   { background: #888; }
+.chip5   { background: #dc2626; }
+.chip10  { background: #1d4ed8; }
+.chip25  { background: #15803d; }
+.chip100 { background: #7c3aed; }
+
+.betRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.betLabel {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.betLabel strong {
+  color: #f0d060;
+  font-size: 16px;
+}
+
+.clearBtn {
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.clearBtn:hover:not(:disabled) { background: rgba(255, 255, 255, 0.18); }
+.clearBtn:disabled { opacity: 0.35; cursor: not-allowed; }

@@ -1,0 +1,25 @@
+.bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 11px 22px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: transform 0.1s ease, opacity 0.1s ease;
+  letter-spacing: 0.03em;
+}
+
+.btn:hover:not(:disabled) { transform: translateY(-1px); opacity: 0.9; }
+.btn:active:not(:disabled) { transform: scale(0.97); }
+.btn:disabled { opacity: 0.3; cursor: not-allowed; transform: none; }
+
+.deal  { background: #f0d060; color: #1a1a1a; }
+.hit   { background: #16a34a; color: white; }
+.stand { background: #dc2626; color: white; }
+.dbl   { background: #d97706; color: white; }
